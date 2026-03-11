@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pong - Multiplayer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="container">
+        <div id="header">
+            <h1>PONG</h1>
+            <div id="status">Connecting...</div>
+        </div>
+        <div id="scoreboard">
+            <span id="score-p1">0</span>
+            <span class="separator">:</span>
+            <span id="score-p2">0</span>
+        </div>
+        <canvas id="game" width="800" height="600"></canvas>
+        <div id="controls">
+            <p>Player 1: <kbd>W</kbd> / <kbd>S</kbd>
+               &nbsp;&bull;&nbsp;
+               Player 2: <kbd>&uarr;</kbd> / <kbd>&darr;</kbd></p>
+        </div>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>
